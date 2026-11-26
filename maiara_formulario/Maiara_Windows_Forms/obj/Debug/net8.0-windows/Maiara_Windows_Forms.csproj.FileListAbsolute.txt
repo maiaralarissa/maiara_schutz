@@ -1,0 +1,16 @@
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\bin\Debug\net8.0-windows\Maiara_Windows_Forms.exe
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\bin\Debug\net8.0-windows\Maiara_Windows_Forms.deps.json
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\bin\Debug\net8.0-windows\Maiara_Windows_Forms.runtimeconfig.json
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\bin\Debug\net8.0-windows\Maiara_Windows_Forms.dll
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\bin\Debug\net8.0-windows\Maiara_Windows_Forms.pdb
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.Form1.resources
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.csproj.GenerateResource.cache
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.AssemblyInfoInputs.cache
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.AssemblyInfo.cs
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.csproj.CoreCompileInputs.cache
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.dll
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\refint\Maiara_Windows_Forms.dll
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.pdb
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\Maiara_Windows_Forms.genruntimeconfig.cache
+C:\Users\aluno\Desktop\maiara_formulario\Maiara_Windows_Forms\obj\Debug\net8.0-windows\ref\Maiara_Windows_Forms.dll
